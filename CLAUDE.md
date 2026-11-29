@@ -233,8 +233,10 @@ l'utilisateur), pas encore publié en artefact ni intégré à Lueur. Lire `ofm/
 **Questions en attente (25 nov., session close à 84 % de contexte)** : (1) « ceux qui ont vu venir les grosses
 opportunités, comment, et laquelle arrive » : répondu en bref ; sources vérifiées et opportunité proposée dans
 `docs/ofm/demande-opportunites.md` (cahier illustré à faire si demandé). (2) « Comment font les meilleures modèles, qui ont
-forcément un manager, pour chiffrer autant ? » : réponse courte donnée ; **à reprendre en premier** avec une recherche
-vérifiée (trafic, prix, messagerie, chat, baleines, IA), en séparant le prouvé (cahiers 1 à 4) du folklore d'agence.
+forcément un manager, pour chiffrer autant ? » : **fait le 29 nov.**, recherche vérifiée dans
+`docs/ofm/reponse-meilleures-modeles.md` (public construit ailleurs ; 73 % des revenus d'OnlyFans dans les messages, PPV
+et pourboires sur l'exercice 2025 ; écrire d'abord aux gros dépensiers fait pire que le hasard sur X5 ; managers à 50–70 %
+selon la BBC ; chatteurs qui se font passer pour la créatrice refusés).
 
 ## Mémoire détaillée — à lire À LA DEMANDE, pas en bloc
 
